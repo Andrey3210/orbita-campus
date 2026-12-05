@@ -1,17 +1,14 @@
-# Registro de uso de IA
+# Registro de uso de inteligencia artificial
 
-| Herramienta | Solicitud | Resultado utilizado | Validación y ajustes | Responsable del registro |
-| --- | --- | --- | --- | --- |
-| Codex | Leer la consigna y adaptar Órbita Finanzas a servicios universitarios. | Especificación, alcance y prototipo React. | Se contrastaron las etapas, módulos y criterios con la consigna. Se adaptaron el dominio y los datos de ejemplo. | Codex, asistente de Andrey |
-| Codex | Exigir un correo válido como ejemplo@unmsm.edu.pe y validar todo el sistema. | Validadores, roles, verificación de buzón, JWT y control de transiciones. | Se añadieron casos negativos de dominio, recursos ajenos, roles, enlaces reutilizados y versiones obsoletas. | Codex, asistente de Andrey |
-| Codex | Preparar commits, versiones y GitHub Pages para el segundo entregable. | Flujos de GitHub Actions, Docker y documentación. | Se comprobaron la compilación, el entorno MySQL y la interacción con perfiles de demostración. | Codex, asistente de Andrey |
-| Codex y generación de imágenes | Completar el acceso institucional, renovar el diseño y adaptar el informe al modelo académico. | Formulario de acceso, recuperación y cambio de contraseña, dos imágenes referenciales de campus y PDF con capturas. | Se ejecutaron pruebas HTTP sobre MySQL y se revisaron escritorio, móvil y el PDF renderizado. | Codex, asistente de Andrey |
-| Codex y Figma | Actualizar el prototipo para que refleje la versión publicada. | Sección editable con vistas de escritorio y móvil, conservando los wireframes originales. | Se revisó el recorrido en Figma y se compararon las vistas de acceso y tablero con el portal. | Codex, asistente de Andrey |
-| Codex | Completar la fase III y cargar casos representativos. | Gateway Caddy, filtro persistente, doce cuentas de evaluación y veinticuatro solicitudes. | Se verificaron los roles y la persistencia tras redesplegar. Se comprobó el alta real con Brevo en un buzón autorizado. | Codex, asistente de Andrey |
+**Proyecto:** Órbita Campus — Grupo 7  
+**Herramienta utilizada:** ChatGPT
 
-## Registro de fase IV
+En el proyecto se confirmó el uso de ChatGPT como apoyo puntual en tres actividades: redacción y revisión de documentación, corrección de errores de programación y revisión de seguridad. Las sugerencias se utilizaron parcialmente y fueron revisadas por el integrante responsable.
 
-| Herramienta | Solicitud | Resultado | ¿Se utilizó? | Validación | Modificaciones | Responsable del registro |
+| Actividad | Solicitud o finalidad | Resultado generado | Utilización | Validación realizada | Modificaciones realizadas | Responsable |
 | --- | --- | --- | --- | --- | --- | --- |
-| Codex | Completar la fase IV a partir de la consigna del curso. | Pruebas de roles y estados, DAST, SAST y medición de rendimiento. | Sí | Ejecución aislada con Chromium, Caddy, Spring Boot y MySQL. | Ajuste de escenarios, revisión de hallazgos y validación de resultados. | Codex, asistente de Andrey |
-| Codex | Agregar logs, métricas, trazas, monitoreo y alertas. | Registro JSON, referencia de soporte y workflow de disponibilidad. | Sí | Comprobación de una petición y correlación por identificador. | El registro se limitó a la ruta de plantilla, método, estado y duración. | Codex, asistente de Andrey |
+| Redacción y revisión de documentación | Revisar el informe final para detectar errores de redacción o partes que necesitaran mayor explicación, especialmente **II. Marco referencial** y **Calidad y entrega final**. | Observaciones y sugerencias puntuales de redacción y claridad. | Parcialmente | Andrey revisó el texto final para comprobar que no quedaran errores de redacción. | Ajustes puntuales en la redacción y las explicaciones de las dos secciones indicadas. | Andrey Zafra Venegas |
+| Corrección de errores de programación | Revisar formularios que aceptaban datos inválidos en el frontend. | Sugerencias para identificar y corregir el comportamiento de validación. | Parcialmente | Andrey ingresó datos incorrectos y comprobó que aparecieran mensajes de error claros. | Se corrigió el comportamiento del frontend que permitía aceptar formularios con datos inválidos. | Andrey Zafra Venegas |
+| Revisión de seguridad | Revisar el proceso de recuperación de contraseña ante la posibilidad de reutilizar un enlace ya utilizado. | Observaciones y sugerencias de corrección sobre el uso único del enlace. | Parcialmente | Andrey intentó reutilizar un enlace de recuperación después de haberlo utilizado. | Se corrigió el problema que permitía utilizar más de una vez el enlace de recuperación. | Andrey Zafra Venegas |
+
+**Nota:** Las solicitudes y resultados están resumidos por actividad; no se presentan como transcripciones literales de conversaciones con ChatGPT.
