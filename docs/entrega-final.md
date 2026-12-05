@@ -7,7 +7,7 @@ Versión **1.0.1** para el Taller de Construcción de Software Web de la UNMSM.
 - [Manual de usuario](manual-usuario.md) · [Manual técnico](manual-tecnico.md) · [Guion de sustentación](sustentacion.md)
 - [Contrato OpenAPI](openapi.yaml) · [Registro de uso de IA de la entrega](registro-ia.md) · [Ejecuciones de calidad](https://github.com/Andrey3210/orbita-campus/actions/workflows/integracion.yml)
 - [Monitoreo de disponibilidad](https://github.com/Andrey3210/orbita-campus/actions/workflows/monitoreo.yml)
-- [Informe final (PDF)](Orbita_Campus_InformeFinal.pdf) · [Manual técnico (PDF)](Orbita_Campus_ManualTecnico.pdf) · [Validación interna terminada · 20/11/2026 (PDF)](Orbita_Campus_Informe%20usuarios.pdf) · [Informe de pruebas · 14/11/2026 (PDF)](Informe%20de%20pruebas.pdf)
+- [Informe final (PDF)](Orbita_Campus_InformeFinal.pdf) · [Manual técnico (PDF)](Orbita_Campus_ManualTecnico.pdf) · [Validación interna terminada · 20/11/2026 (PDF)](Orbita_Campus_Informe%20usuarios.pdf) · [Informe de pruebas · 20/11/2026, v1.2.0 (PDF)](Orbita_Campus_Informe_Pruebas_v1.2.0_20-11-2026.pdf) · [Evidencia anterior · 14/11/2026 (PDF)](Informe%20de%20pruebas.pdf)
 - [Informe final en Drive](https://drive.google.com/file/d/1Igksxy_7uKhAOYAcLzEo3uE8jE8aLZQs/view)
 
 La fase IV agrega pruebas de aceptación de navegador, análisis estático con SpotBugs y FindSecBugs, pruebas DAST de caja negra y mediciones de carga, estrés y recuperación sobre MySQL. Las ejecuciones automatizadas conservan resultados que permiten identificar el escenario y la respuesta observada.
