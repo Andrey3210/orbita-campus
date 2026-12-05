@@ -2,3 +2,4 @@
 *.jpg binary
 *.png binary
 *.webp binary
+docs/*.pdf binary
